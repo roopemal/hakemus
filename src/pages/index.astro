@@ -1,6 +1,5 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import WpIntro from '../components/WpIntro.astro';
 import { Picture } from 'astro:assets';
 import golf from '../assets/golf.jpg';
 import kentta from '../assets/kentta-usva.jpg';
@@ -25,8 +24,6 @@ const lipukkeet = ['100 % IHMISEN TEKEMÄ<br />(+ VÄHÄN CLAUDEA)', 'EI SISÄLL
 ---
 
 <Layout title={title} description={description}>
-	<WpIntro />
-
 	<header class="palkki">
 		<nav class="valikko mono" aria-label="Päävalikko">
 			<a href="#kuka">Kuka</a>
@@ -314,7 +311,7 @@ const lipukkeet = ['100 % IHMISEN TEKEMÄ<br />(+ VÄHÄN CLAUDEA)', 'EI SISÄLL
 					<div><dt>TIETOKANNAT</dt><dd>0</dd></div>
 				</dl>
 				<p class="mono pieni loppu">
-					© 2026 {hakija.nimi}.<br />Yksikään WordPress-asennus ei loukkaantunut tämän sivun teossa. Paitsi se yksi alussa.
+					© 2026 {hakija.nimi}.<br />Yksikään WordPress-asennus ei loukkaantunut tämän sivun teossa.
 				</p>
 			</div>
 		</section>
@@ -341,9 +338,8 @@ const lipukkeet = ['100 % IHMISEN TEKEMÄ<br />(+ VÄHÄN CLAUDEA)', 'EI SISÄLL
 		addEventListener('beforeprint', () => document.querySelectorAll('img[loading="lazy"]').forEach((i) => (i.loading = 'eager')));
 
 		// Pääsiäismuna: jos "Soitetaanko?" painetaan heti, sivu ilahtuu.
-		// Aika lasketaan siitä, kun intro on suljettu (tai sivun latauksesta, jos introa ei näytetty).
-		let alku = performance.now();
-		document.getElementById('intro')?.addEventListener('close', () => (alku = performance.now()));
+		// Aika lasketaan sivun latauksesta.
+		const alku = performance.now();
 		const nopea = document.getElementById('nopea');
 		document.getElementById('soitetaanko').addEventListener('click', () => {
 			if (performance.now() - alku > 8000) return;
@@ -1690,7 +1686,6 @@ const lipukkeet = ['100 % IHMISEN TEKEMÄ<br />(+ VÄHÄN CLAUDEA)', 'EI SISÄLL
 		.maisema,
 		.ylos,
 		.nopea,
-		.intro,
 		.skip,
 		.lippu-kanta,
 		.tcg-holo,

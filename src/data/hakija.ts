@@ -91,7 +91,7 @@ export const projektit = [
 		paikka: 'Oma projekti',
 		kuvaus: 'Portfolio, joka on itsessään näyte: nopea, saavutettava, turvallinen ja hakukoneiden (ja tekoälyjen) ymmärtämä verkkosivu.',
 		tein: 'Rakensin sivun Astrolla Claude Coden kanssa, versionhallinta GitHubissa ja julkaisu Vercelissä. Laitoin myös tietoturvan kuntoon: HTTP-tietoturvaotsikot, Content Security Policy, jonka skriptitiivisteet lasketaan joka buildissa automaattisesti, sekä yhteystiedot piiloon roskapostibotilta.',
-		tulos: '0 pluginia, 0 tietokantaa, tietoturvaotsikot kunnossa ja alle 5 kt JavaScriptiä, josta suurin osa kuluu WordPressin tuhoamiseen.',
+		tulos: '0 pluginia, 0 tietokantaa, tietoturvaotsikot kunnossa ja vain muutama kilotavu JavaScriptiä.',
 		tagit: ['Astro', 'Claude Code', 'GitHub', 'Vercel', 'CSP'],
 		linkki: 'https://github.com/roopemal/hakemus',
 		linkkiTeksti: 'Katso koodi GitHubissa',

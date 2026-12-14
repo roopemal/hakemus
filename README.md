@@ -6,7 +6,6 @@ Tehty Astrolla ja Claude Codella, versionhallinta GitHubissa, julkaisu Verceliss
 
 ## Mitä sivulla on
 
-- **WordPress-intro:** musta ruutu ja päivitysilmoitus, jonka voi särkeä kuin lasin (`src/components/WpIntro.astro`).
 - **Yksi sivu, kuusi "arkkia":** pinoutuvat osiot, aikajana, case-kortit, repäistävät projektiliput ja holografinen keräilykortti (`src/pages/index.astro`).
 - **Sisältö yhdessä paikassa:** tekstit ja tiedot tiedostossa `src/data/hakija.ts`.
 - **Hakunäkyvyys:** title ja description, schema.org-rakenteinen data, sivukartta ja `llms.txt` tekoälyhakuja varten.
