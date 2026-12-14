@@ -1,6 +1,6 @@
-# Hakemus: Oman median asiantuntija @ Julkee x Lempee
+# Roope Malmberg: portfolio
 
-Työhakemus, joka on itsessään verkkosivu: **[hakemus-roope.vercel.app](https://hakemus-roope.vercel.app)**
+Portfolio, joka on itsessään näyte (alun perin työhakemukseksi tehty sivu): **[hakemus-roope.vercel.app](https://hakemus-roope.vercel.app)**
 
 Tehty Astrolla ja Claude Codella, versionhallinta GitHubissa, julkaisu Vercelissä. Ei WordPressiä, ei pluginia, ei tietokantaa.
 

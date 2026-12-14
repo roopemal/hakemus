@@ -87,9 +87,9 @@ export const projektit = [
 		linkkiTeksti: 'Lue tuorein kirjoittamani sivu',
 	},
 	{
-		nimi: 'Tämä hakemussivu',
+		nimi: 'Tämä portfoliosivu',
 		paikka: 'Oma projekti',
-		kuvaus: 'Hakemus, joka on itsessään näyte: nopea, saavutettava, turvallinen ja hakukoneiden (ja tekoälyjen) ymmärtämä verkkosivu.',
+		kuvaus: 'Portfolio, joka on itsessään näyte: nopea, saavutettava, turvallinen ja hakukoneiden (ja tekoälyjen) ymmärtämä verkkosivu.',
 		tein: 'Rakensin sivun Astrolla Claude Coden kanssa, versionhallinta GitHubissa ja julkaisu Vercelissä. Laitoin myös tietoturvan kuntoon: HTTP-tietoturvaotsikot, Content Security Policy, jonka skriptitiivisteet lasketaan joka buildissa automaattisesti, sekä yhteystiedot piiloon roskapostibotilta.',
 		tulos: '0 pluginia, 0 tietokantaa, tietoturvaotsikot kunnossa ja alle 5 kt JavaScriptiä, josta suurin osa kuluu WordPressin tuhoamiseen.',
 		tagit: ['Astro', 'Claude Code', 'GitHub', 'Vercel', 'CSP'],
@@ -98,23 +98,23 @@ export const projektit = [
 	},
 ];
 
-// Miksi Julkee x Lempee -perustelut
+// Miten työskentelen
 export const syyt = [
 	{
-		otsikko: 'Koska WordPress on minullekin jo nähty',
-		teksti: 'Olen nähnyt WordPressin kahdelta puolelta: myin sitä Zonerilla ja päivitin sen plugineja Planmarkilla. Tiedän siis tarkalleen, mistä asiakkaat haluavat eroon, ja osaan perustella, miksi. Teillä siitä on jo päästy.',
+		otsikko: 'WordPress on nähty kahdelta puolelta',
+		teksti: 'Myin sitä Zonerilla ja päivitin sen plugineja Planmarkilla. Tiedän siis tarkalleen, mistä asiakkaat haluavat eroon, ja osaan perustella, miksi kevyempi ratkaisu kannattaa.',
 	},
 	{
-		otsikko: 'Koska työkalut saa valita itse',
-		teksti: 'Kokeilen mieluummin kuin ihmettelen. Planmarkilla otin LinkedIn-myynnin tueksi käyttöön Dripifyn automatisoidut viestikampanjat ja markkinatutkimuksen apuriksi Geminin.',
+		otsikko: 'Kokeilen mieluummin kuin ihmettelen',
+		teksti: 'Uuden työkalun testaan heti, kun siitä voi olla hyötyä. Planmarkilla otin LinkedIn-myynnin tueksi käyttöön Dripifyn automatisoidut viestikampanjat ja markkinatutkimuksen apuriksi Geminin.',
 	},
 	{
-		otsikko: 'Koska mokista ei rangaista, viestimättömyydestä kyllä',
+		otsikko: 'Mokista kerrotaan heti',
 		teksti: 'Virheistä oppii usein enemmän kuin onnistumisista, kunhan niistä kertoo heti. Penisilliinikin syntyi mokasta, ja onneksi Fleming kertoi siitä muille.',
 	},
 	{
-		otsikko: 'Koska 8 tuntia kuussa oppimiseen',
-		teksti: 'Ensimmäiset tunnit menisivät GEO:hon eli siihen, miten sivut saadaan näkymään ChatGPT:n ja Googlen tekoälyvastauksissa. Sitten markkinoinnin automaatioihin. Opit jaan tiimille, ettei kenenkään tarvitse keksiä pyörää uudestaan.',
+		otsikko: 'Opin koko ajan',
+		teksti: 'Juuri nyt opettelen GEO:ta eli sitä, miten sivut saadaan näkymään ChatGPT:n ja Googlen tekoälyvastauksissa, ja sen jälkeen markkinoinnin automaatioita. Opit jaan eteenpäin, ettei kenenkään tarvitse keksiä pyörää uudestaan.',
 	},
 ];
 
@@ -125,5 +125,5 @@ export const polku = [
 	{ vuosi: '2024', otsikko: 'Verkkokauppa.com', teksti: 'Lego-myyjä.' },
 	{ vuosi: '2025', otsikko: 'Zoner Oy', teksti: 'Webhotellit ja verkkotunnukset. Myyntiä pienyrittäjille, kaupat 100–2 500 €. Myös WordPress-hostingia.' },
 	{ vuosi: '2025–', otsikko: 'Planmark Oy', teksti: 'ESG-raportoinnin ohjelmistoalusta isoille yrityksille. Myynnistä EU-markkinoihin, Google Adsiin, GA4:ään ja nettisivujen teksteihin.' },
-	{ vuosi: 'Seuraavaksi', otsikko: 'Julkee x Lempee', teksti: 'Oman median asiantuntija?' },
+	{ vuosi: 'Seuraavaksi', otsikko: 'Sinun tiimisi?', teksti: 'Verkkosivut, hakunäkyvyys ja markkinoinnin järjestelmät. Töihin tai projektiksi.' },
 ];

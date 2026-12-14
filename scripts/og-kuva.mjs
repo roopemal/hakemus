@@ -13,7 +13,7 @@ const svg = `
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
 	<rect width="1200" height="630" fill="${kerma}"/>
 	<text x="72" y="96" font-family="${mono}" font-size="22" letter-spacing="2" fill="${muste}">
-		<tspan fill="${punainen}">●</tspan> HAKEMUS · OMAN MEDIAN ASIANTUNTIJA @ JULKEE X LEMPEE
+		<tspan fill="${punainen}">●</tspan> PORTFOLIO · VERKKOSIVUT · SEO · MARKKINOINTI
 	</text>
 	<text x="64" y="300" font-family="${sans}" font-weight="900" font-size="190" letter-spacing="-4" fill="${muste}">ROOPE</text>
 	<text x="68" y="418" font-family="${sans}" font-weight="900" font-size="112" letter-spacing="4" fill="${muste}">MALMBERG<tspan fill="${punainen}">.</tspan></text>

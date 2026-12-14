@@ -6,8 +6,8 @@ import golf from '../assets/golf.jpg';
 import kentta from '../assets/kentta-usva.jpg';
 import { hakija, esittely, tapaukset, osaaminen, projektit, syyt, polku } from '../data/hakija';
 
-const title = `${hakija.nimi}: hakemus, Oman median asiantuntija | Julkee x Lempee`;
-const description = `${hakija.etunimi} hakee Julkee x Lempeen Oman median asiantuntijaksi. Verkkosivut, SEO ja AI-haku sekä markkinoinnin järjestelmät. Tehty Astrolla, ilman ainuttakaan pluginia.`;
+const title = `${hakija.nimi}: verkkosivut, SEO ja markkinoinnin järjestelmät`;
+const description = `${hakija.nimi}n portfolio: verkkosivut, SEO ja AI-haku sekä markkinoinnin järjestelmät. Avoinna töille ja freelance-projekteille. Tehty Astrolla, ilman ainuttakaan pluginia.`;
 
 // Yhteystiedot ovat koodattuina jo datatiedostossa (ks. hakija.ts), selain avaa ne
 const { emailKoodattu, puhelinKoodattu } = hakija;
@@ -52,7 +52,7 @@ const lipukkeet = ['100 % IHMISEN TEKEMÄ<br />(+ VÄHÄN CLAUDEA)', 'EI SISÄLL
 
 			<div class="hero-ala">
 				<p class="mono pieni">
-					Hakemus<br />Oman median asiantuntija<br />@ Julkee x Lempee
+					Portfolio<br />Verkkosivut · SEO · Markkinointi<br />@ Helsinki
 				</p>
 				<div>
 					<p class="hero-lause">
@@ -276,9 +276,9 @@ const lipukkeet = ['100 % IHMISEN TEKEMÄ<br />(+ VÄHÄN CLAUDEA)', 'EI SISÄLL
 		</section>
 
 		<section id="miksi" class="arkki arkki-punainen" aria-labelledby="miksi-otsikko">
-			<div class="valilehti mono"><span>miksi.txt</span><span>05 / 06</span></div>
+			<div class="valilehti mono"><span>miten.txt</span><span>05 / 06</span></div>
 			<div class="arkki-sisa">
-				<h2 id="miksi-otsikko" class="iso-lause nouse"><em>Miksi juuri</em> Julkee x Lempee?</h2>
+				<h2 id="miksi-otsikko" class="iso-lause nouse"><em>Miten</em> työskentelen.</h2>
 				<ol class="syyt" role="list">
 					{
 						syyt.map((s, i) => (
@@ -299,7 +299,7 @@ const lipukkeet = ['100 % IHMISEN TEKEMÄ<br />(+ VÄHÄN CLAUDEA)', 'EI SISÄLL
 				<h2 id="yhteys-otsikko" class="iso-lause jattiko nouse">
 					Jutellaanko? Ensimmäinen <em>kahvi</em> menee minun piikkiini.
 				</h2>
-				<p class="aloitus">Voin aloittaa kuukauden irtisanomisajan jälkeen. Toimistopäivät Katajanokalla sopivat hyvin.</p>
+				<p class="aloitus">Etsin uutta työpaikkaa ja otan vastaan myös freelance-projekteja. Helsingissä tai etänä.</p>
 				<a class="sahkoposti suojattu" href="#yhteys" data-k={emailKoodattu} data-tyyppi="mailto">Sähköposti</a>
 				<div class="yhteys-rivi mono">
 					<a class="suojattu" href="#yhteys" data-k={puhelinKoodattu} data-tyyppi="tel">Puhelin</a>
